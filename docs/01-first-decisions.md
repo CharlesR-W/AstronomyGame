@@ -1,6 +1,6 @@
 # First decisions
 
-Status: draft for discussion, 2026-10-25.  Nothing here is settled.  The spec in
+Status: draft for discussion, 2026-10-25, revised the same day after the Codex critique in `02-codex-critique.md` (see section 8).  Nothing here is settled.  The spec in
 `00-original-spec.md` is treated as a reference, not a goal sheet.
 
 ## 1. The structural claim everything else hangs on
@@ -82,19 +82,36 @@ before narrative detail, before any UI, and long before an engine.
 Recommendation: exact point-vortex dynamics for N of order 6 to 12, integrated
 accurately (the Smith and Boghosian scheme or simply a high-order adaptive
 integrator with energy and momentum checks).  Hold **one** modification in
-reserve to supply the top-rung anomaly.  Leading candidate: a screening length
-(the Bessel-function kernel of vortices in a thin superconducting film), so the
-ideal law holds at short range and fails for distant pairs.  Not decided; a
-bounded domain or a weak finite-core correction are alternatives.
+reserve to supply the top-rung anomaly.  Leading candidate: a short-range
+kernel, so the ideal law holds at one range and fails at another.  The kernel
+must be specified explicitly (London-type exponential screening and thin-film
+Pearl screening have different far tails; do not borrow the analogy loosely).
+A bounded domain or a weak finite-core correction are alternatives.
+
+Stronger variant, raised after the critique: author the interaction kernel
+from the start.  Any dynamics of the form $\dot{\mathbf r}_i = \sum_j \Gamma_j
+R \nabla_i G(|\mathbf r_i - \mathbf r_j|)$ keeps the Hamiltonian structure and
+the conservation laws of point vortices for *any* radial $G$.  Choosing a
+$G$ that is logarithmic over one range and something else elsewhere means a
+player who recognises "vortices" gets the structure (transverse, first order,
+additive) but still has to measure the law.  This directly answers the
+recognition objection without leaving the tractable class.
 
 What this buys, all known results that we do not have to discover ourselves:
 
-- Equal same-sign pair: rotates about its midpoint with period
-  $T = 2\pi^2 d^2 / \Gamma$, so $T \propto d^2$.  General same-sign pair:
-  $\omega = (\Gamma_1+\Gamma_2)/(2\pi d^2)$.
-- Opposite-sign pair: translates at speed $\Gamma/(2\pi d)$.  No "orbit."
-- Three vortices integrable, four or more chaotic: a built-in limit of
-  prediction with a clean dependence on N.
+- Any pair: the separation vector rotates at
+  $\omega = (\Gamma_1+\Gamma_2)/(2\pi d^2)$, so $T = 4\pi^2 d^2/|\Gamma_1+\Gamma_2|$
+  and $T \propto d^2$ at fixed total strength.  (Verified numerically for the
+  equal case: $T = 2\pi^2 d^2/\Gamma$.)  Note $T/d^2$ measures the *total*
+  strength only; it cannot tell an equal pair from an unequal one.
+- Equal-and-opposite pair only: translates at speed $|\Gamma|/(2\pi d)$
+  (verified numerically).  Unequal opposite pairs rotate about a
+  circulation-weighted centre that lies outside the pair.  No "orbit" in the
+  Kepler sense anywhere.
+- Three vortices integrable; four or more generically non-integrable, with
+  integrable special cases (regular polygons, zero total circulation and
+  impulse).  A prediction horizon therefore has to be demonstrated for the
+  chosen configuration, not assumed from N.
 - Tight pair in a distant field: secular drift and a known averaging problem.
 - No inertia: the law is for velocities, not accelerations.  The Newtonian
   moment is realising that.
@@ -121,19 +138,28 @@ proposal:
   document: generic brightness, or the physically grounded reading, the speed
   that object induces at the observer, $\Gamma_j / (2\pi r_j)$.  The grounded
   choice links intensity to strength and distance in a way the player can
-  eventually derive rather than calibrate, and it gives negative-strength
-  objects an opposite apparent direction, which is a real discoverable fact.
-  The generic choice is safer and less cute.  I lean grounded, but want to
-  check what it gives away.
+  eventually derive rather than calibrate.  Correction after critique: a
+  *scalar* speed cannot flip a bearing; only a *vector* reading (transverse to
+  the true bearing, reversed for negative strength) does that, and a
+  source-resolved vector sense nearly hands the player superposition and the
+  velocity law outright.  So the live options are scalar induced speed, or a
+  generic brightness.  Either way the sensor model has to be written down
+  explicitly, including how sources are separated.
 - Objects are **not labelled**.  Identification across nights is the player's
   problem, as it was for comets.  (Prototype may relax this.)
 
-What falls out for free: the whole sky circles once per home-pair rotation.
-That is the diurnal motion, and the Copernican move is realising it is the
-home pair turning.  The home pair's separation is then the first **baseline**:
-as the observer circles, nearby objects shift direction, which is parallax,
-and gives distances in units of the home separation.  That bootstraps the
-distance ladder without assuming the intensity law.
+What falls out, stated carefully: bearings relative to the partner are
+invariant under any common rotation, so the home pair's spin is *not* visible
+as a diurnal sweep in those bearings.  What is visible is that the observer
+moves on a circle of radius $d_{\rm home}/2$, so nearby objects show a periodic
+bearing wobble of amplitude about $d_{\rm home}/2D$, with the home period and
+a fixed phase relation across all near objects.  That is parallax, and it
+gives distances in units of the home separation, but only once the wobble
+is separated from the objects' own motion.  How well that separation can be
+done from one station, and what it assumes, is exactly the identifiability
+question that Prototype 0 must answer; see section 8.  An alternative that
+makes it easy, perhaps too easy, is a second observatory on the partner
+vortex, giving true triangulation.
 
 ### D3. The ladder, provisional, five rungs
 
@@ -144,41 +170,64 @@ recurrences are real.  Measurement: periods, recurrence ratios, the "day."
 Commitment: a recurrence predicted several cycles out.  Legacy: a table of
 periods and an identification scheme.
 
-**Rung 1, the day is us.**  Inherited: the catalogue.  Dispute: does the sky
-turn or do we.  Measurement: subtract the diurnal rotation and find that the
-residual motions are simpler; parallax of nearby objects against distant ones.
-Commitment: a conjunction time predicted in the de-rotated frame.  Legacy: the
-de-rotated frame and the home baseline as unit of length.
+**Rung 1, the wobble is us.**  Inherited: the catalogue.  Dispute: the
+period-matched wobbles of the near objects, are they motions of those objects
+or of us.  Measurement: the wobbles share one period and a fixed phase
+relation to the partner's bearing; attributing them to the observer's own
+circular motion gives one consistent set of distances.  Commitment: the
+wobble amplitude and phase of a newly catalogued object, predicted from its
+intensity or from its membership in a known pair, before a season of data.
+(A conjunction time is rotation-invariant and cannot decide this dispute.)
+Legacy: a geometric picture with the home baseline as the unit of length.
 
-**Rung 2, the ruler.**  Inherited: distances for near objects.  Dispute: are
-the rotating pairs one kind of thing or several.  Measurement: pair periods
-against pair separations, $T \propto d^2$ for isolated equal pairs, with
-departures for unequal ones that give $\Gamma_1+\Gamma_2$; this calibrates the
-intensity law and turns pairs into transferable rulers and clocks.
-Commitment: the separation of a pair too distant for parallax, predicted from
-its period, then confirmed when a later measurement reaches it.  Legacy: a
-standard of length and a standard of strength.
+**Rung 2, families and the ruler.**  Inherited: distances for near objects.
+Dispute: are the rotating pairs one kind of thing or several.  Measurement:
+pair periods against pair separations, finding $T \propto d^2$ holds within a
+family but the constant differs between families; the constant is a property
+(total strength) and intensity at known distance correlates with it.  This
+calibrates the intensity law, and only then do pairs become transferable
+rulers and clocks.  Commitment: the separation of a pair too distant for
+parallax, predicted from its period plus its intensity-inferred strength
+class, confirmed when a later baseline reaches it.  Legacy: standards of
+length and strength, with the circularity (strength needs distance, distance
+needs strength) broken by the near-pair calibration and recorded as an
+assumption.
 
 **Rung 3, the law of motion.**  Inherited: distances, strengths, periods.
-Dispute: what moves things.  Rival models: a central-force story with a hidden
-centre, versus pairwise transverse velocities with no centre.  Measurement:
-translating opposite pairs, drift of pair centres in the field of others,
-additivity.  Commitment: the path of a free single, or the drift of a pair,
-over a long interval.  Triumph: the law is first order; nothing coasts.
-Legacy: an equation of motion.
+Dispute: what moves things.  The rivals must be *specified model classes*,
+not slogans: for example (a) each object's velocity is a sum of pairwise
+contributions depending on separation and the partner's strength class, vs
+(b) each object accelerates toward a hidden centre with a force law and free
+initial velocities.  Measurement: translating opposite pairs, drift of pair
+centres in the field of others, additivity across configurations.
+Commitment: the path of a free single, or the drift of a pair, over a long
+interval.  Triumph: the first-order class predicts across configurations with
+no free velocities, and no two objects in the same configuration were ever
+seen with different velocities.  This is predictive sufficiency within a
+class, not a proof of ontology: any first-order flow is also a trajectory of
+some second-order system, so "nothing coasts" is a claim about the data's
+economy, Kepler-style, and the game should let a rival say so.  Legacy: an
+equation of motion.
 
-**Rung 4, perturbation and the edge.**  Inherited: the law.  Dispute: a
+**Rung 4, perturbation and standards.**  Inherited: the law.  Dispute: a
 standard clock pair that has drifted against the catalogue; is the instrument
 broken or the world.  Measurement: secular drift as a function of perturber
-distance, a resonance between two pair periods, and a four-body subsystem
-whose prediction fails on a knowable horizon.  Commitment: a prediction with a
-stated horizon.  Triumph: identifying the limit rather than crossing it.
-Legacy: the reserved twist appears here as the first anomaly the law cannot
-absorb, and the game ends with it open.
+distance; a resonance between two pair periods.  Commitment: the drift rate
+of a second standard pair.  Legacy: environmental corrections to standards.
 
-Rung 3 is the one I am least sure is well posed: the player needs enough
-non-pair motion to see the law, which constrains the world configuration from
-D1.  This is the second calculation to run.
+**Rung 5, the edge.**  Inherited: corrected standards.  Two distinct
+disputes that must not be conflated: a many-body subsystem whose forecast
+fails on a demonstrated horizon although the law is right (sensitivity), and
+the reserved twist, a range where the law itself is wrong.  Commitment: a
+prediction with a stated horizon and tolerance.  Triumph: telling the two
+failures apart.  The game ends with the twist open.
+
+Rung 3 is the one I was least sure about; the critique confirmed it needs the
+rival classes written out and a configuration with enough non-pair motion.
+The original rung 4 is now split in two, since chaotic forecast failure is
+not evidence against the law.  The ladder need not be one of overthrow at
+every step: rungs 0, 2, and 4 are calibration and unification, and the design
+should allow more than one route between rungs.
 
 ### D4. Who plays, and what does play look like
 
@@ -234,8 +283,57 @@ physicist-player, and how long it takes.
 
 ## 7. Next actions (after answers)
 
-1. Configuration search for D1: a script that samples N-vortex systems,
-   integrates for a long span, and reports lifetime, pair count, and the
-   distance distribution seen from a candidate home vortex.
-2. Sealed-world module with a seed and an observer log emitter.
-3. One analytic note on what rung 3 needs from the configuration.
+1. **Identifiability study** (first, per the critique): one small synthetic
+   world, any plausible configuration; emit the proposed observation channel;
+   try to reconstruct geometry while fitting rival observer-motion,
+   target-motion, and intensity models.  Exhibit what is indistinguishable
+   and what extra measurement separates it.  This decides D2 and whether
+   rung 1 is a discovery or a script.
+2. Configuration search for D1 (second): sample N-vortex systems, integrate
+   long, report lifetime, pair census, and the distance distribution from a
+   candidate home vortex, scored against the discrimination criteria from 1.
+3. Sealed-world module with a seed and an observer log emitter.
+4. Written rival model classes for rung 3.
+
+## 8. Revisions after the Codex critique
+
+`02-codex-critique.md` is the full review.  What changed in this document:
+
+- Physics corrected: pair period formula generalised and translation
+  restricted to equal-and-opposite pairs (both verified numerically);
+  "four or more chaotic" replaced by "generically non-integrable, horizon to
+  be demonstrated"; screening kernel to be specified, not borrowed.
+- D2 rewritten: partner-relative bearings are rotation-invariant, so the
+  observable is the parallax wobble, not a diurnal sweep, and single-station
+  parallax needs assumptions about target motion that must be tested.
+- Intensity: scalar speed cannot reverse a bearing; vector sense gives too
+  much away; sensor model must be explicit.
+- Ladder: rung 1 dispute and commitment replaced; rung 2 made honest about
+  the strength-distance circularity; rung 3 rivals made into model classes
+  with a sufficiency claim; old rung 4 split into 4 and 5.
+- First calculation swapped: identifiability before stability search.
+- D1 strengthened with the authored-kernel idea, which answers the
+  recognition objection inside the tractable class.
+
+Critique points accepted but not yet acted on, for the user to weigh:
+
+- **Recognition is still serious.**  A physicist who recognises vortices gets
+  rung 3 nearly for free.  The authored kernel helps; Codex also suggests
+  benchmarking against a finite-core particle model before choosing.
+- **Two observatories** (one per home vortex) as the observational situation.
+  Makes distances easy and gives an instrument-building story; may remove
+  the rung 1 discovery.
+- **D4 hybrid preserves parameters, not conceptual surprise.**  Codex's
+  advice is to recruit a blind physicist playtester now.  I think that is
+  right and the hybrid is a fallback.
+- **D5 risks a scheduled exam.**  Codex proposes that a rung end requires a
+  player-chosen discriminating observation, an answered objection from a
+  rival, and transfer of the result to a new case; and that calibration or
+  exclusion should count as victories.  I would adopt this as the gate.
+
+Where the critique says this document converted open preferences into
+requirements: fair on gates (commitment was an assistant proposal, now
+weakened per above), on scope (four to six text vignettes is my proposal,
+not a decision), and on notebook-first play biasing toward code tools.
+On fields: they were deferred on simulation cost and validation risk, not on
+"pre-GR" grounds; the lore framing is optional.
