@@ -8,8 +8,9 @@ Status (2026-12-14): remade as a browser game.  Three chapters are playable
 end to end.  See `HANDOFF.md` for the state and what comes next, and
 `docs/07-remake.md` for the design.
 
-**Play:** open `index.html` through any file server.  On the owner's laptop
-it is already served at `http://astronomygame-84471f.localhost:8771/index.html`.
+**Play:** https://charlesr-w.github.io/AstronomyGame/ (GitHub Pages serves
+`main`).  Locally, open `index.html` through any file server; on the owner's
+laptop it is already served at `http://astronomygame-84471f.localhost:8771/index.html`.
 `?ch=two` or `?ch=three` jumps to a later chapter; `&reset` wipes the save.
 
 **If you intend to play, do not open** `src/world/sealed/`, `docs/sealed/`,
