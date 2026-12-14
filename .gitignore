@@ -3,7 +3,7 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 outputs/
-game/
+/game/
 *.egg-info/
 .pytest_cache/
 node_modules
