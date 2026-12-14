@@ -1,28 +1,37 @@
-# AstronomyGame
+# AstronomyGame ("The Long Watch", working title)
 
 A game in which the player develops an alien analogue of astronomy: real
 measurement, rival theories, and a ladder of effective theories, in a world
 whose physics is not ours.
 
-Status (2026-11-24): a first playable Prototype 0 (observation logs plus the
-player's own tools) on a provisional sealed world; first studies done and
-independently reviewed.  See `HANDOFF.md` for the state, how to play, and
-what comes next.
+Status (2026-12-14): remade as a browser game.  Three chapters are playable
+end to end.  See `HANDOFF.md` for the state and what comes next, and
+`docs/07-remake.md` for the design.
 
-- `docs/00-original-spec.md`: the founding spec written with GPT.  Reference,
-  not a goal sheet.
-- `docs/01-first-decisions.md`: the ladder and the first decisions.
-- `docs/02-codex-critique.md`: adversarial review of 01.
-- `docs/03-decisions-record.md`: what was actually decided (authoritative).
-- `docs/04-identifiability.md`: can rung 1 be discovered from one station.
-  Part 2 spoils rungs 0 and 1 for a blind player.
-- `docs/05-rung3-rival-classes.md`: rival model classes for the law of motion.
-- `docs/06-codex-review-of-studies.md`: independent review of 04 and 05.
-  Spoils rungs 0 and 1.
-- `docs/refs/physics-claims.md`: physics claims checked against sources.
-- `sim/`, `proto0/`, `search/`, `analysis/`: simulator, player harness,
-  configuration search, studies.
-- `world/`: the sealed game world.  Do not open.
+**Play:** open `index.html` through any file server.  On the owner's laptop
+it is already served at `http://astronomygame-84471f.localhost:8771/index.html`.
+`?ch=two` or `?ch=three` jumps to a later chapter; `&reset` wipes the save.
 
-Run the tests with `uv run pytest -q`.  Start a game with
-`uv run python -m proto0 new`, then `uv run python -m proto0 briefing`.
+**If you intend to play, do not open** `src/world/sealed/`, `docs/sealed/`,
+`src/game/chapters/`, `scripts/bot/` or `scripts/dev/`.  They hold the hidden
+world and the solutions.
+
+```
+index.html            the game (plain ES modules, canvas, no build step)
+src/world/            dynamics, the observation door, sealed/ (the hidden world)
+src/machine/          machines (wheels, arms, posts, the eye), prediction, fitting
+src/game/             state, records, chapters
+src/ui/               board (ring and plan), chart, panels
+styles/, assets/      look
+test/                 node --test test/
+scripts/shot.mjs      screenshot the page
+scripts/bot/          solver bots that play each chapter in the real page (spoilers)
+scripts/playtest/     mouse-and-keyboard driver for blind playtests
+scripts/dev/          sealed design tools (spoilers)
+docs/                 00-06 the earlier design, 07 the remake, sealed/ spoilers
+archive/proto0-python Prototype 0 (command line, Python), kept for reference
+```
+
+Tests: `node --test test/`.  The screenshot and bot scripts need
+`playwright-core` (here `node_modules` is a symlink to another project's) and
+`/usr/bin/chromium`.

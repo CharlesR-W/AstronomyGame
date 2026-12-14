@@ -6,3 +6,4 @@ outputs/
 game/
 *.egg-info/
 .pytest_cache/
+node_modules

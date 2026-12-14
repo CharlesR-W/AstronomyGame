@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Long Watch</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles/fonts.css">
+<link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+<header id="top">
+  <div class="brand"><span class="mark"></span>THE LONG WATCH</div>
+  <div id="chapter-tag"></div>
+  <div class="spacer"></div>
+  <div id="frame-tag"></div>
+  <button id="btn-chapters" class="ghost" title="Chapters">Chapters</button>
+  <button id="btn-help" class="ghost" title="How this works">?</button>
+</header>
+
+<aside id="left">
+  <section id="brief"></section>
+  <section id="drawer">
+    <nav class="tabs" id="drawer-tabs">
+      <button data-tab="lights">Lights</button>
+      <button data-tab="machine">Machine</button>
+    </nav>
+    <div id="drawer-body"></div>
+  </section>
+</aside>
+
+<main id="board-wrap">
+  <div id="board-tools"></div>
+  <canvas id="board"></canvas>
+  <div id="board-hint"></div>
+  <div id="board-view"></div>
+</main>
+
+<aside id="right">
+  <div class="panel-head" id="chart-head"></div>
+  <canvas id="chart"></canvas>
+  <div class="panel-head" id="resid-head"></div>
+  <canvas id="resid"></canvas>
+</aside>
+
+<footer id="bottom">
+  <div id="transport"></div>
+  <div id="score"></div>
+  <div id="actions"></div>
+</footer>
+
+<div id="overlay" hidden></div>
+<div id="toast" hidden></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

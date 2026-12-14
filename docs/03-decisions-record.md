@@ -75,3 +75,66 @@ have one common cause tied to the partner direction", because "the observer
 moves" is exactly degenerate with a coherent motion of everything else from
 one station.  Whether that weaker reading is acceptable is an open question
 for the user (HANDOFF).
+
+## 2026-12-14 (agent session, remake; nothing below is a user decision)
+
+The user gave a free hand: keep the high-level vision, drop any mechanical
+decision, design from the mechanisms, make progress.  Choices made under that
+licence, for the user to confirm or overturn:
+
+**Form: a browser game, not logs plus tools.**  Supersedes D5.  One static
+page, canvas, no build step.  Reason: the user had never seen any gameplay
+and Prototype 0 gave nothing to look at or handle.  The Python prototype is
+kept under `archive/proto0-python/`.
+
+**Four mechanisms** (`docs/07-remake.md`): the sky drawn as a ring; a chart
+of bearing against time with a strip of what the machine leaves over; a
+machine the player builds from wheels, arms, posts and the eye; a trial in
+which the machine forecasts an unseen season against a rival's machine.
+This makes stage 2 of the progression vision (the armillary) the whole game
+for now.  Ruled out for now: observation budgets, filed commitments scored
+against a contract.
+
+**A new world, built by construction.**  A hierarchy of nested pairs, so
+that wheels on wheels are the right language at leading order.  Supersedes
+the Prototype 0 instance and the scored configuration search.  D1 (the
+substrate) and D2 (one observatory) are kept.
+
+**True up.**  A button refines the numbers of a machine by least squares.
+It never changes the structure.  Bearings do not fix the overall scale of a
+machine, so when the eye rides an arm that arm is the unit of length.
+
+**Chapters are generations.**  Each chapter is a later keeper with a better
+instrument who inherits what the last one established (the frame of fixed
+lights, the unit of time, the last machine).
+
+**Rung 1 is played as an honest tie.**  Chapter II sets "the eye rides a
+wheel" against a rival machine with the eye at rest.  From one station the
+two forecast alike, and the game says so and leaves the dispute open.  This
+answers the open question on the meaning of rung 1 in the way the
+identifiability study pointed: the common-cause reading, with "it is us" left
+to a later chapter.
+
+**Working title "The Long Watch", names of lights and people.**  Placeholders.
+
+
+**Chapter III has a decisive trial.**  Added later the same day.  The third
+chapter's trial asks both machines to forecast something neither has been
+shown, and only one can.  This is the first trial that tells two fitting
+machines apart, and the pattern later chapters should aim for.
+
+**A chapter checks what a machine does, never how it is built.**  A blind
+playtester found a second, equivalent solution to chapter II.  It is accepted
+and has its own ending.  Where a later chapter needs a particular build to
+start from, it is handed down as "the settlement's copy" and the text says
+so.
+
+**The checklist says less.**  Both rounds of blind playtests said the list of
+steps turns discovery into following.  Changed after round two: only the
+step in hand is spelled out, the steps to come are a count ("four more steps
+after this"), and the procedure for a step is behind a "How" link beside the
+hints.  Whether to go further (no list at all, goals found from the story) is
+a change of the game's character and is left for the user.
+
+**A step is earned on release.**  A step that depends on a number is checked
+when the hand lets go of it, never while it is dragged past the right value.
