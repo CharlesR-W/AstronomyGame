@@ -1,0 +1,59 @@
+full-range 300 epochs, fresh process (disk cache): 0.18s
+repeat in process: 0.02s
+single far reading, new world object: 0.01s
+assess wall 2.3s; N=80
+{
+ "n_obj": 16,
+ "n_epochs": 80,
+ "sigma_est": 0.0029849091378481157,
+ "n_detected": 14,
+ "n_period_matched": 8,
+ "lock_log10p": -7.854330387701112,
+ "max_abs_dchi_matched": 0.2300878390519756,
+ "bic_A1": -11400.264251817816,
+ "bic_B": -11722.639772919236,
+ "bic_C": -14279.591300461172,
+ "rms_A1": 0.010179521617932685,
+ "rms_B": 0.008207245714154519,
+ "rms_C": 0.0028906802393210288,
+ "rms_A1_detected": 0.010823758435666691,
+ "dBIC_B_minus_A1": -322.3755211014195,
+ "dBIC_C_minus_A1": -2879.3270486433557,
+ "dBIC_B_minus_A1_lockset": 71.78480350661357,
+ "lock_set": [
+  1,
+  2,
+  5,
+  8,
+  9,
+  12,
+  14,
+  15
+ ],
+ "prefers_observer_motion": false
+}
+pairB[6]           D0=   38.3 eps_expected=0.0152 eps_A1=+0.0151 ampB/se=  49.9 freq_ratio=0.480 dchi=+2.56 rmsA1=0.0167 rmsC=0.0030 Imean=6.599e-03 Imod=0.033
+pairA[3]           D0=   23.4 eps_expected=0.0249 eps_A1=+0.0230 ampB/se=  49.9 freq_ratio=0.999 dchi=+0.23 rmsA1=0.0171 rmsC=0.0027 Imean=6.032e-03 Imod=0.040
+near_single[2]     D0=    9.5 eps_expected=0.0613 eps_A1=+0.0648 ampB/se= 137.5 freq_ratio=1.002 dchi=+0.00 rmsA1=0.0030 rmsC=0.0028 Imean=2.101e-03 Imod=0.052
+pairC[7]           D0=   55.3 eps_expected=0.0106 eps_A1=+0.0108 ampB/se=  40.8 freq_ratio=0.214 dchi=-1.45 rmsA1=0.0113 rmsC=0.0031 Imean=1.945e-03 Imod=0.030
+pairB[5]           D0=   37.5 eps_expected=0.0156 eps_A1=+0.0160 ampB/se=  53.9 freq_ratio=0.451 dchi=-0.61 rmsA1=0.0169 rmsC=0.0032 Imean=6.624e-03 Imod=0.041
+wideW[13]          D0=  169.1 eps_expected=0.0034 eps_A1=+0.0027 ampB/se=   6.1 freq_ratio=0.958 dchi=+0.05 rmsA1=0.0032 rmsC=0.0029 Imean=5.373e-04 Imod=0.021
+pairD[11]          D0=   99.2 eps_expected=0.0059 eps_A1=+0.0076 ampB/se=  25.5 freq_ratio=0.273 dchi=+0.16 rmsA1=0.0079 rmsC=0.0034 Imean=1.432e-03 Imod=0.029
+far2[16]           D0=  329.6 eps_expected=0.0018 eps_A1=+0.0015 ampB/se=   3.7 freq_ratio=4.737 dchi=+2.90 rmsA1=0.0031 rmsC=0.0028 Imean=1.445e-04 Imod=0.021
+wideW[14]          D0=  173.3 eps_expected=0.0034 eps_A1=+0.0030 ampB/se=   6.8 freq_ratio=0.957 dchi=+0.06 rmsA1=0.0031 rmsC=0.0030 Imean=2.522e-04 Imod=0.023
+far1[15]           D0=  260.4 eps_expected=0.0022 eps_A1=+0.0031 ampB/se=   6.7 freq_ratio=1.002 dchi=-0.18 rmsA1=0.0028 rmsC=0.0026 Imean=3.474e-04 Imod=0.020
+pairC[8]           D0=   55.9 eps_expected=0.0104 eps_A1=+0.0096 ampB/se=  36.6 freq_ratio=0.230 dchi=+1.10 rmsA1=0.0118 rmsC=0.0023 Imean=1.943e-03 Imod=0.029
+far3[17]           D0=  419.6 eps_expected=0.0014 eps_A1=+0.0009 ampB/se=   3.6 freq_ratio=10.269 dchi=-1.66 rmsA1=0.0029 rmsC=0.0026 Imean=1.795e-04 Imod=0.020
+pairE_opp[10]      D0=   75.3 eps_expected=0.0077 eps_A1=+0.0061 ampB/se=  13.3 freq_ratio=1.028 dchi=+0.03 rmsA1=0.0046 rmsC=0.0028 Imean=1.206e-03 Imod=0.033
+pairD[12]          D0=  100.9 eps_expected=0.0058 eps_A1=+0.0045 ampB/se=  33.4 freq_ratio=0.202 dchi=-2.96 rmsA1=0.0080 rmsC=0.0029 Imean=1.428e-03 Imod=0.025
+pairA[4]           D0=   23.7 eps_expected=0.0246 eps_A1=+0.0261 ampB/se=  57.1 freq_ratio=0.993 dchi=-0.23 rmsA1=0.0175 rmsC=0.0026 Imean=5.991e-03 Imod=0.039
+pairE_opp[9]       D0=   75.1 eps_expected=0.0078 eps_A1=+0.0069 ampB/se=  15.1 freq_ratio=1.027 dchi=+0.08 rmsA1=0.0046 rmsC=0.0033 Imean=1.684e-03 Imod=0.028
+pairA: peak period 676.6 ticks amp 0.0504 rad (130 sigma); expected pair period 673.9 ticks (1.73 home)
+pairB: peak period 846.4 ticks amp 0.0483 rad (125 sigma); expected pair period 845.0 ticks (2.17 home)
+pairC: peak period 1685.3 ticks amp 0.0322 rad (83 sigma); expected pair period 1690.0 ticks (4.33 home)
+pairE_opp: peak period 3204.2 ticks amp 0.0149 rad (39 sigma); expected pair period 3369.3 ticks (8.64 home)
+pairD: peak period 1576.6 ticks amp 0.0260 rad (67 sigma); expected pair period 1583.4 ticks (4.06 home)
+wideW: peak period 6976.4 ticks amp 0.0122 rad (31 sigma); expected pair period 46186.0 ticks (118.45 home)
+far1: sweep period 390.18 ticks (home period 389.93 ticks)
+far2: sweep period 390.23 ticks (home period 389.93 ticks)
+far3: sweep period 390.20 ticks (home period 389.93 ticks)

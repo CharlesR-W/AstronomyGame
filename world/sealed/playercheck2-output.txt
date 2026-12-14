@@ -1,0 +1,40 @@
+== 80 epochs / 4 periods
+{"sigma_est": 0.0024760791302778423, "n_detected": 8, "n_period_matched": 6, "lock_log10p": -9.444883000812238, "dBIC_B_minus_A1": 108.33638432213775, "dBIC_C_minus_A1": 56.04453824207485, "rms_A1": 0.0025592964763282854, "rms_C": 0.0023687554105517386, "prefers_observer_motion": true}
+  near_single  eps_A1=+0.0648 ampB/se= 165.8 freq_ratio=1.002 dchi=+0.00 rmsA1=0.0030
+  pairA        eps_A1=+0.0245 ampB/se=  62.7 freq_ratio=1.001 dchi=-0.01 rmsA1=0.0020
+  pairB        eps_A1=+0.0155 ampB/se=  39.7 freq_ratio=0.998 dchi=-0.00 rmsA1=0.0021
+  pairC        eps_A1=+0.0102 ampB/se=  26.0 freq_ratio=0.998 dchi=-0.03 rmsA1=0.0022
+  pairD        eps_A1=+0.0060 ampB/se=  15.5 freq_ratio=1.012 dchi=+0.02 rmsA1=0.0023
+  far1         eps_A1=+0.0031 ampB/se=   8.1 freq_ratio=1.002 dchi=-0.18 rmsA1=0.0028
+  far2         eps_A1=+0.0015 ampB/se=   4.4 freq_ratio=4.737 dchi=+2.90 rmsA1=0.0031
+  far3         eps_A1=+0.0009 ampB/se=   4.3 freq_ratio=10.269 dchi=-1.66 rmsA1=0.0029
+== 60 epochs / 3 periods
+{"sigma_est": 0.0024106587756023267, "n_detected": 7, "n_period_matched": 6, "lock_log10p": -8.836397761193345, "dBIC_B_minus_A1": 93.83865550974679, "dBIC_C_minus_A1": 56.16997938383338, "rms_A1": 0.0025851944311194096, "rms_C": 0.0023489454032556696, "prefers_observer_motion": true}
+  near_single  eps_A1=+0.0646 ampB/se= 147.2 freq_ratio=1.003 dchi=-0.00 rmsA1=0.0030
+  pairA        eps_A1=+0.0243 ampB/se=  55.4 freq_ratio=1.000 dchi=-0.02 rmsA1=0.0021
+  pairB        eps_A1=+0.0154 ampB/se=  35.1 freq_ratio=1.001 dchi=+0.00 rmsA1=0.0022
+  pairC        eps_A1=+0.0100 ampB/se=  22.8 freq_ratio=1.001 dchi=-0.02 rmsA1=0.0022
+  pairD        eps_A1=+0.0059 ampB/se=  13.5 freq_ratio=1.020 dchi=+0.01 rmsA1=0.0023
+  far1         eps_A1=+0.0031 ampB/se=   7.1 freq_ratio=1.021 dchi=-0.12 rmsA1=0.0026
+  far2         eps_A1=+0.0010 ampB/se=   4.5 freq_ratio=0.469 dchi=+2.87 rmsA1=0.0031
+  far3         eps_A1=+0.0011 ampB/se=   3.4 freq_ratio=10.282 dchi=+0.71 rmsA1=0.0028
+== 80 epochs / 4 periods, late start
+{"sigma_est": 0.0026451742032651115, "n_detected": 8, "n_period_matched": 7, "lock_log10p": -6.469861565751856, "dBIC_B_minus_A1": 55.49336630833568, "dBIC_C_minus_A1": -17.749169555789194, "rms_A1": 0.0028769624404043335, "rms_C": 0.0025135999341877133, "prefers_observer_motion": true}
+  near_single  eps_A1=+0.0261 ampB/se=  62.5 freq_ratio=0.997 dchi=+0.01 rmsA1=0.0032
+  pairA        eps_A1=+0.0111 ampB/se=  26.7 freq_ratio=1.009 dchi=+0.06 rmsA1=0.0022
+  pairB        eps_A1=+0.0168 ampB/se=  40.3 freq_ratio=1.002 dchi=+0.01 rmsA1=0.0028
+  pairC        eps_A1=+0.0050 ampB/se=  12.1 freq_ratio=0.999 dchi=+0.07 rmsA1=0.0026
+  pairD        eps_A1=+0.0058 ampB/se=  14.1 freq_ratio=1.005 dchi=-0.08 rmsA1=0.0023
+  far1         eps_A1=+0.0025 ampB/se=   6.4 freq_ratio=0.980 dchi=+0.25 rmsA1=0.0033
+  far2         eps_A1=+0.0019 ampB/se=   5.3 freq_ratio=0.951 dchi=-0.29 rmsA1=0.0032
+  far3         eps_A1=+0.0008 ampB/se=   5.6 freq_ratio=2.031 dchi=-1.86 rmsA1=0.0031
+== 160 epochs / 8 periods
+{"sigma_est": 0.002605065506036005, "n_detected": 8, "n_period_matched": 7, "lock_log10p": -11.700341887525122, "dBIC_B_minus_A1": 147.62150393265983, "dBIC_C_minus_A1": 38.12714876278369, "rms_A1": 0.0026535650309264993, "rms_C": 0.0025186497113934133, "prefers_observer_motion": true}
+  near_single  eps_A1=+0.0653 ampB/se= 224.3 freq_ratio=1.000 dchi=-0.00 rmsA1=0.0030
+  pairA        eps_A1=+0.0248 ampB/se=  85.2 freq_ratio=1.000 dchi=-0.01 rmsA1=0.0021
+  pairB        eps_A1=+0.0154 ampB/se=  53.0 freq_ratio=0.999 dchi=+0.00 rmsA1=0.0022
+  pairC        eps_A1=+0.0104 ampB/se=  35.7 freq_ratio=1.000 dchi=-0.03 rmsA1=0.0023
+  pairD        eps_A1=+0.0060 ampB/se=  20.4 freq_ratio=1.000 dchi=-0.02 rmsA1=0.0022
+  far1         eps_A1=+0.0027 ampB/se=   9.3 freq_ratio=1.008 dchi=-0.01 rmsA1=0.0031
+  far2         eps_A1=+0.0012 ampB/se=   4.3 freq_ratio=1.010 dchi=-0.07 rmsA1=0.0030
+  far3         eps_A1=+0.0010 ampB/se=   5.0 freq_ratio=0.174 dchi=-2.40 rmsA1=0.0031

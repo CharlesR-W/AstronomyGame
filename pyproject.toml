@@ -1,0 +1,18 @@
+[project]
+name = "astronomygame"
+version = "0.0.1"
+description = "Prototype simulator and studies for an alien-astronomy discovery game"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "pandas>=3.1.1",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

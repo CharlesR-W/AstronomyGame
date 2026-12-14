@@ -1,0 +1,42 @@
+{
+ "n_candidates": 7,
+ "n_errors": 0,
+ "n_eligible": 0,
+ "n_survived_full_run": 7,
+ "end_events": {
+  "survived": 7
+ },
+ "failed_checks": {
+  "lock": 5,
+  "far references 0 < 2": 6,
+  "no object with detectable second harmonic": 7,
+  "H drift too large (integration not trusted)": 2,
+  "some distance changes too fast": 1
+ },
+ "score_quantiles": {
+  "0.0": 0.7333,
+  "0.25": 0.8,
+  "0.5": 0.825,
+  "0.75": 0.8625,
+  "1.0": 0.9167
+ },
+ "lifetime_quantiles": {
+  "0.0": 1000.0,
+  "0.25": 1000.0,
+  "0.5": 1000.0,
+  "0.75": 1000.0,
+  "1.0": 1000.0
+ },
+ "horizon_quantiles": {
+  "0.0": 334.75,
+  "0.25": 1000.0,
+  "0.5": 1000.0,
+  "0.75": 1000.0,
+  "1.0": 1000.0
+ },
+ "settings": {
+  "t_end": 1000.0,
+  "rtol": 1e-09,
+  "seed": 2
+ }
+}

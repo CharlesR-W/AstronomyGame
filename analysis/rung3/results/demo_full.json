@@ -1,0 +1,86 @@
+{
+ "fitted": {
+  "A_a_p": [
+   0.1595150951549737,
+   1.000695740725572
+  ],
+  "B_b_q": [
+   0.05,
+   3.0
+  ],
+  "truth_g": "a=1/(2pi)=0.159, p=1"
+ },
+ "config1": {
+  "fit_rms_A": 0.0027258370292636814,
+  "fit_rms_B": Infinity,
+  "forecast_rms_A": 0.0071422093665908515,
+  "forecast_rms_B": Infinity,
+  "forecast_rms_B_without_Q": Infinity,
+  "forecast_rms_A_without_Q": 0.0038151865786925127
+ },
+ "config2": {
+  "forecast_rms_A": 0.05998652373659267,
+  "forecast_rms_B": Infinity,
+  "forecast_rms_A_without_Q": 0.014099578503638676,
+  "forecast_rms_B_without_Q": Infinity
+ },
+ "setup": {
+  "gammas": [
+   1.0,
+   1.0,
+   0.5,
+   0.6,
+   -0.6
+  ],
+  "conf1": [
+   [
+    -0.5,
+    0.0
+   ],
+   [
+    0.5,
+    0.0
+   ],
+   [
+    3.0,
+    0.0
+   ],
+   [
+    -5.0,
+    -2.75
+   ],
+   [
+    -5.0,
+    -3.25
+   ]
+  ],
+  "conf2": [
+   [
+    0.0,
+    -0.75
+   ],
+   [
+    0.0,
+    0.75
+   ],
+   [
+    -3.0,
+    1.0
+   ],
+   [
+    2.75,
+    -5.0
+   ],
+   [
+    3.25,
+    -5.0
+   ]
+  ],
+  "noise": 0.01,
+  "T_fit": 20.0,
+  "T_end": 60.0,
+  "T_runin": 2.0,
+  "dt": 0.5,
+  "B_class": "B1: a_i = -sum_j Gamma_j b d^-q n_ij, free initial velocities"
+ }
+}

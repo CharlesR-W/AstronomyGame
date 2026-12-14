@@ -1,0 +1,358 @@
+{
+ "k_needed": [
+  {
+   "sig_y": 0.05,
+   "sig_x": 0.05,
+   "strength_ratio": 2.0,
+   "sig_lnL": 0.3,
+   "test": "ols",
+   "K_needed": null,
+   "frac_induced_ok": 0.158,
+   "frac_independent_ok": 1.0
+  },
+  {
+   "sig_y": 0.05,
+   "sig_x": 0.05,
+   "strength_ratio": 2.0,
+   "sig_lnL": 0.3,
+   "test": "budget",
+   "K_needed": 4,
+   "frac_induced_ok": 0.9565,
+   "frac_independent_ok": 0.9625
+  },
+  {
+   "sig_y": 0.05,
+   "sig_x": 0.05,
+   "strength_ratio": 2.0,
+   "sig_lnL": 1.0,
+   "test": "ols",
+   "K_needed": null,
+   "frac_induced_ok": 0.158,
+   "frac_independent_ok": 0.9445
+  },
+  {
+   "sig_y": 0.05,
+   "sig_x": 0.05,
+   "strength_ratio": 2.0,
+   "sig_lnL": 1.0,
+   "test": "budget",
+   "K_needed": 3,
+   "frac_induced_ok": 0.952,
+   "frac_independent_ok": 0.989
+  },
+  {
+   "sig_y": 0.05,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "sig_lnL": 0.3,
+   "test": "ols",
+   "K_needed": 11,
+   "frac_induced_ok": 0.9385,
+   "frac_independent_ok": 0.9315
+  },
+  {
+   "sig_y": 0.05,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "sig_lnL": 0.3,
+   "test": "budget",
+   "K_needed": 3,
+   "frac_induced_ok": 0.952,
+   "frac_independent_ok": 0.945
+  },
+  {
+   "sig_y": 0.05,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "sig_lnL": 1.0,
+   "test": "ols",
+   "K_needed": null,
+   "frac_induced_ok": 0.668,
+   "frac_independent_ok": 1.0
+  },
+  {
+   "sig_y": 0.05,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "sig_lnL": 1.0,
+   "test": "budget",
+   "K_needed": 3,
+   "frac_induced_ok": 0.952,
+   "frac_independent_ok": 0.987
+  },
+  {
+   "sig_y": 0.2,
+   "sig_x": 0.05,
+   "strength_ratio": 2.0,
+   "sig_lnL": 0.3,
+   "test": "ols",
+   "K_needed": 38,
+   "frac_induced_ok": 0.9425,
+   "frac_independent_ok": 0.9095
+  },
+  {
+   "sig_y": 0.2,
+   "sig_x": 0.05,
+   "strength_ratio": 2.0,
+   "sig_lnL": 0.3,
+   "test": "budget",
+   "K_needed": 11,
+   "frac_induced_ok": 0.9555,
+   "frac_independent_ok": 0.9295
+  },
+  {
+   "sig_y": 0.2,
+   "sig_x": 0.05,
+   "strength_ratio": 2.0,
+   "sig_lnL": 1.0,
+   "test": "ols",
+   "K_needed": null,
+   "frac_induced_ok": 0.8205,
+   "frac_independent_ok": 0.938
+  },
+  {
+   "sig_y": 0.2,
+   "sig_x": 0.05,
+   "strength_ratio": 2.0,
+   "sig_lnL": 1.0,
+   "test": "budget",
+   "K_needed": 4,
+   "frac_induced_ok": 0.957,
+   "frac_independent_ok": 0.953
+  },
+  {
+   "sig_y": 0.2,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "sig_lnL": 0.3,
+   "test": "ols",
+   "K_needed": 13,
+   "frac_induced_ok": 0.9365,
+   "frac_independent_ok": 0.918
+  },
+  {
+   "sig_y": 0.2,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "sig_lnL": 0.3,
+   "test": "budget",
+   "K_needed": 6,
+   "frac_induced_ok": 0.9535,
+   "frac_independent_ok": 0.913
+  },
+  {
+   "sig_y": 0.2,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "sig_lnL": 1.0,
+   "test": "ols",
+   "K_needed": 72,
+   "frac_induced_ok": 0.944,
+   "frac_independent_ok": 0.9105
+  },
+  {
+   "sig_y": 0.2,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "sig_lnL": 1.0,
+   "test": "budget",
+   "K_needed": 3,
+   "frac_induced_ok": 0.9535,
+   "frac_independent_ok": 0.902
+  }
+ ],
+ "correlated_scatter": [
+  {
+   "sig_y": 0.05,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 5,
+   "sig_c": 0.05,
+   "frac_flagged": 0.17700000000000005
+  },
+  {
+   "sig_y": 0.05,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 5,
+   "sig_c": 0.1,
+   "frac_flagged": 0.523
+  },
+  {
+   "sig_y": 0.05,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 5,
+   "sig_c": 0.2,
+   "frac_flagged": 0.8935
+  },
+  {
+   "sig_y": 0.05,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 5,
+   "sig_c": 0.4,
+   "frac_flagged": 0.9915
+  },
+  {
+   "sig_y": 0.05,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 10,
+   "sig_c": 0.05,
+   "frac_flagged": 0.252
+  },
+  {
+   "sig_y": 0.05,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 10,
+   "sig_c": 0.1,
+   "frac_flagged": 0.778
+  },
+  {
+   "sig_y": 0.05,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 10,
+   "sig_c": 0.2,
+   "frac_flagged": 0.99
+  },
+  {
+   "sig_y": 0.05,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 10,
+   "sig_c": 0.4,
+   "frac_flagged": 1.0
+  },
+  {
+   "sig_y": 0.05,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 20,
+   "sig_c": 0.05,
+   "frac_flagged": 0.384
+  },
+  {
+   "sig_y": 0.05,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 20,
+   "sig_c": 0.1,
+   "frac_flagged": 0.9525
+  },
+  {
+   "sig_y": 0.05,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 20,
+   "sig_c": 0.2,
+   "frac_flagged": 1.0
+  },
+  {
+   "sig_y": 0.05,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 20,
+   "sig_c": 0.4,
+   "frac_flagged": 1.0
+  },
+  {
+   "sig_y": 0.2,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 5,
+   "sig_c": 0.05,
+   "frac_flagged": 0.055499999999999994
+  },
+  {
+   "sig_y": 0.2,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 5,
+   "sig_c": 0.1,
+   "frac_flagged": 0.09950000000000003
+  },
+  {
+   "sig_y": 0.2,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 5,
+   "sig_c": 0.2,
+   "frac_flagged": 0.27249999999999996
+  },
+  {
+   "sig_y": 0.2,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 5,
+   "sig_c": 0.4,
+   "frac_flagged": 0.7255
+  },
+  {
+   "sig_y": 0.2,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 10,
+   "sig_c": 0.05,
+   "frac_flagged": 0.0675
+  },
+  {
+   "sig_y": 0.2,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 10,
+   "sig_c": 0.1,
+   "frac_flagged": 0.12949999999999995
+  },
+  {
+   "sig_y": 0.2,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 10,
+   "sig_c": 0.2,
+   "frac_flagged": 0.4665
+  },
+  {
+   "sig_y": 0.2,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 10,
+   "sig_c": 0.4,
+   "frac_flagged": 0.9339999999999999
+  },
+  {
+   "sig_y": 0.2,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 20,
+   "sig_c": 0.05,
+   "frac_flagged": 0.07550000000000001
+  },
+  {
+   "sig_y": 0.2,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 20,
+   "sig_c": 0.1,
+   "frac_flagged": 0.1815
+  },
+  {
+   "sig_y": 0.2,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 20,
+   "sig_c": 0.2,
+   "frac_flagged": 0.6945
+  },
+  {
+   "sig_y": 0.2,
+   "sig_x": 0.05,
+   "strength_ratio": 4.0,
+   "K": 20,
+   "sig_c": 0.4,
+   "frac_flagged": 0.995
+  }
+ ]
+}

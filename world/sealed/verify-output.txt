@@ -1,0 +1,24 @@
+N=18 home_period=16.4526 t_end=16880.6 pieces=52
+integration wall time 0.3s
+drift H: 6.232e-07 (value 22.3351)
+drift Px: 4.775e-12 (value -944.1883)
+drift Py: 5.457e-12 (value 1221.0841)
+drift L: 3.274e-06 (value 1268241.2583)
+home: sep min 0.9992 max 1.0011 initial 1.0000
+pairA: sep min 1.1989 max 1.2042 initial 1.2000
+pairB: sep min 1.8983 max 1.9044 initial 1.9000
+pairC: sep min 1.8989 max 1.9040 initial 1.9000
+pairE_opp: sep min 1.1955 max 1.2096 initial 1.2000
+pairD: sep min 2.5969 max 2.6035 initial 2.6000
+wideW: sep min 11.9346 max 12.1493 initial 12.0000
+home: nearest other cluster ever 8.85; distance from home min 0.00 max 0.00
+near_single: nearest other cluster ever 7.46; distance from home min 8.85 max 55.04
+pairA: nearest other cluster ever 7.46; distance from home min 22.21 max 146.08
+pairB: nearest other cluster ever 12.21; distance from home min 28.88 max 50.55
+pairC: nearest other cluster ever 39.07; distance from home min 54.92 max 156.95
+pairE_opp: nearest other cluster ever 28.73; distance from home min 28.73 max 91.00
+pairD: nearest other cluster ever 44.59; distance from home min 75.68 max 142.07
+wideW: nearest other cluster ever 51.13; distance from home min 100.34 max 190.68
+far1: nearest other cluster ever 187.09; distance from home min 244.41 max 307.38
+far2: nearest other cluster ever 247.87; distance from home min 288.19 max 375.00
+far3: nearest other cluster ever 323.42; distance from home min 402.45 max 484.10

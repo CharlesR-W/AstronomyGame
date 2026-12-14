@@ -1,0 +1,3 @@
+perturbation 1e-06, span x1.25: worst pair separation change 0.0124 (fraction), closest cluster-cluster approach 7.46
+perturbation 0.001, span x1.25: worst pair separation change 0.0124 (fraction), closest cluster-cluster approach 7.46
+perturbation 0.01, span x1.25: worst pair separation change 0.0125 (fraction), closest cluster-cluster approach 7.45

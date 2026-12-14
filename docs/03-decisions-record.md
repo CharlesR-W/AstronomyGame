@@ -43,3 +43,35 @@ should move through stages in the kind of work the player does:
 4. Possibly code.
 
 This is a guide for Prototype 1 onward.  Prototype 0 is logs plus notebook.
+
+## 2026-11-23 (agent session; nothing below is a user decision)
+
+Provisional choices made by agents during an unattended session, recorded so
+that the user can confirm or overturn them.  Hidden values are not recorded
+here; they are in `world/sealed/DESIGN.md`, which the user does not read.
+
+**Observation protocol (`sim/protocol.py`).**  Observations are scheduled by
+clock reading and the reported time is the requested reading, so timestamps
+carry no information about clock defects.  One reading is one whole-sky
+snapshot.  Observations are deterministic, so repeating an instant cannot
+reduce noise.  Object labels are persistent and opaque.  Reason: an
+adversarial review of the plan found that scheduling on true time would leak
+the clock defect and that undefined repeat behaviour would make studies and
+harness disagree.  Rules out: averaging down noise by re-observing.
+
+**Harness rules (`proto0/`).**  One unit of budget per new epoch; repeats
+free; time only runs forward by default (a designer flag turns this off).
+Reason: makes cadence and span the player's real decisions, as 01 section 5
+intends.
+
+**Sealed world, provisional instance.**  Built by construction rather than by
+the scored search, because the search and its scoring contract were not ready
+in time.  The sealed-world agent chose the kernel, the intensity-law variant,
+noise levels, clock defect, budget and reading range.  To be replaced or
+confirmed by the scored search (HANDOFF, next tasks 2 and 3).
+
+**Rung 1 reading.**  The identifiability study scored rung 1 as "the wobbles
+have one common cause tied to the partner direction", because "the observer
+moves" is exactly degenerate with a coherent motion of everything else from
+one station.  Whether that weaker reading is acceptable is an open question
+for the user (HANDOFF).
