@@ -138,3 +138,8 @@ a change of the game's character and is left for the user.
 
 **A step is earned on release.**  A step that depends on a number is checked
 when the hand lets go of it, never while it is dragged past the right value.
+
+**The repository is public (2026-12-14).**  The user chose to publish the
+whole repository, sealed files included, and to serve the game from `main`
+with GitHub Pages.  The hidden-instance rule still governs what agents print
+into chat and into docs the user reads; it no longer governs what is in git.

@@ -25,10 +25,11 @@ that acts through the same actions as the page:
 
 Chapters IV to VI exist only as a plan in `docs/sealed/ladder.md` (spoilers).
 
-Nothing of the remake is committed.  Branch `remake` (local, not pushed) has
-two commits that predate the remake: the import of the uncommitted Prototype
-0 session from the VPS, and its move under `archive/`.  See "Sealed material
-and git".
+The remake is committed and published (2026-12-14).  `main` and `remake` are
+the same commit on GitHub; the repository is public and GitHub Pages serves
+`main` at https://charlesr-w.github.io/AstronomyGame/, so a push to `main`
+publishes.  The game has a card on the user's site (`crw-blog`,
+`_data/games.yml`, id `long-watch`).  See "Sealed material and git".
 
 ## Playing
 
@@ -189,14 +190,14 @@ middle of a crowded plan; the driver honours one `--shot` per command.
 `src/world/sealed/` holds the world; `docs/sealed/`, `src/game/chapters/`,
 `scripts/bot/` and `scripts/dev/` spoil it.  Committing them puts the hidden
 instance and the solutions in the repository history (and on GitHub if
-pushed; the remote is private).  Not committing them means the game exists
-only on this machine.  That choice is the user's and has not been made for
-the remake.  Note that the two local commits on `remake` already contain the
-old prototype's sealed world under `archive/proto0-python/world/sealed/`;
-that world is no longer the game's.
+pushed).  The user chose on 2026-12-14 to commit them and to make the whole
+repository public, so the sealed files are public too.  The rule about what
+may be printed into chat and into docs the user reads is unchanged.  The
+history also holds the old prototype's sealed world under
+`archive/proto0-python/world/sealed/`; that world is no longer the game's.
 
 The copy on the VPS (`~/code/AstronomyGame`) still has the Prototype 0 session
-uncommitted and will conflict with a pull of `remake`.
+uncommitted and will conflict with a pull of `main`.
 
 ## The hidden-instance rule (unchanged, important)
 
